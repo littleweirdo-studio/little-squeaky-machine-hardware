@@ -46,6 +46,9 @@ The hardware designs in [`fabrication`](fabrication) were created using EasyEDA 
 
 We made some changes to revision 3.0 to meet safety and noise-reduction requirements. We produced a small batch of five and are testing the hardware and software intensively. Hopefully, this version can be produced in production quantities. In the fabrication files you also find the extendable designs for the external human interaction interfaces.
 
+<img width="1024"  alt="IMG_6846" src="https://github.com/user-attachments/assets/88e528d0-b4d0-4e41-a0c5-f07d189f2391" />
+<img width="1024" alt="IMG_6838" src="https://github.com/user-attachments/assets/875c935d-3422-4dd6-a63b-16f7b32d0efd" />
+
 ![front pcb](docs/images/revision_4_0_pcb_front.png "revision 4.0 pcb")
 
 The extendable with 5 touch points and 3 external touch points for connecting other capacitive touch objects:
